@@ -1,0 +1,11 @@
+{
+  "name": "app-registro-obligatorio",
+  "version": "1.0.0",
+  "description": "App con Firebase y módulos",
+  "scripts": {
+    "dev": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

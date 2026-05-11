@@ -187,7 +187,8 @@ onAuthStateChanged(auth, (user) => {
             cargarDatosDashboard(user);
         }
     } else {
-        if (paginaActual.includes("dashboard.html")) {
+        // Protegemos el dashboard, el index, o si el usuario entra a la ruta raíz "/"
+        if (paginaActual.includes("dashboard.html") || paginaActual.includes("index.html") || paginaActual === "/") {
             window.location.href = "login.html";
         }
     }

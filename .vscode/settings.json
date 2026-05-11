@@ -1,0 +1,7 @@
+{
+    "fiveServer.highlight": true,
+    "fiveServer.openTerminal": true,
+    "fiveServer.navigate": true,
+    "editor.formatOnSave": false,
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+}

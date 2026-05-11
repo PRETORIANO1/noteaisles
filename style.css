@@ -1,0 +1,24 @@
+/* Asegurar bordes y tamaños correctos en todo el documento */
+* {
+    box-sizing: border-box;
+}
+
+/* Ajuste del header en el panel para evitar desbordes en dispositivos estrechos */
+header {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Reglas específicas para pantallas de teléfonos celulares */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    input, select, button {
+        width: 100%;
+        font-size: 16px !important; /* Previene el zoom automático molesto en móviles iOS */
+        padding: 12px;
+        margin-bottom: 15px;
+    }
+}
