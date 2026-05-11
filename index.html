@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Panel de Control</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+
+    <header style="display: flex; justify-content: space-between; align-items: center;">
+        <h1>Panel Principal</h1>
+        <button id="btnLogout" style="background-color: #ff4d4d;">Cerrar Sesión</button>
+    </header>
+
+    <div id="contenido-privado">
+        <h2>Hola, <span id="userEmailDisplay">Cargando...</span></h2>
+        
+        <div style="padding: 15px; border: 1px solid #ccc; margin-bottom: 20px;">
+            <h3>Tus Datos de Perfil</h3>
+            <p id="datosExtras">Buscando información en Firestore...</p>
+        </div>
+
+        <div style="padding: 15px; border: 1px solid #005A9C; margin-bottom: 20px;">
+            <h3>Bitácora Médica (Citas)</h3>
+            <form id="formCita" style="margin-bottom: 15px;">
+                <label>Psicólogo/Especialista:</label>
+                <input type="text" id="psicologoCita" required placeholder="Nombre del profesional">
+                <label>Fecha y Hora:</label>
+                <input type="datetime-local" id="fechaCita" required>
+                <button type="submit">Agendar Cita</button>
+            </form>
+            <h4>Mis Citas Programadas</h4>
+            <ul id="listaCitas">
+                <li>Cargando citas...</li>
+            </ul>
+        </div>
+
+        <div style="padding: 15px; border: 1px solid #2E8B57;">
+            <h3>Comunicación Directa (Chats)</h3>
+            <button id="btnCrearChat">Iniciar Chat de Prueba</button>
+            <ul id="listaChats" style="margin-top: 15px;">
+                <li>Cargando chats...</li>
+            </ul>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
