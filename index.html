@@ -1,51 +1,64 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Panel de Control</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
-    <link rel="stylesheet" href="style.css">
+    <title>Inicio - No te aisles</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-
-    <header style="display: flex; justify-content: space-between; align-items: center;">
-        <h1>Panel Principal</h1>
-        <button id="btnLogout" style="background-color: #ff4d4d;">Cerrar Sesión</button>
-    </header>
-
-    <div id="contenido-privado">
-        <h2>Hola, <span id="userEmailDisplay">Cargando...</span></h2>
-        
-        <div style="padding: 15px; border: 1px solid #ccc; margin-bottom: 20px;">
-            <h3>Tus Datos de Perfil</h3>
-            <p id="datosExtras">Buscando información en Firestore...</p>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logo de No te aisles" class="logo-img">
         </div>
+       <ul class="nav-links">
+      
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lecturas.html">Lecturas</a></li><li><a href="emergencia.html" class="btn-borde-alerta">Emergencia</a></li>
+            <li><a href="ejercicios.html">Ejercicios</a></li>
+            <li><a href="contenidomultimedia.html">Videos</a></li> 
+            <li><button id="btn-tema" class="btn-tema" title="Cambiar luz">🌗</button></li>
+            <li><a href="login.html" >Iniciar Sesión</a></li>
+         
+        </ul>
+    </nav>
 
-        <div style="padding: 15px; border: 1px solid #005A9C; margin-bottom: 20px;">
-            <h3>Bitácora Médica (Citas)</h3>
-            <form id="formCita" style="margin-bottom: 15px;">
-                <label>Psicólogo/Especialista:</label>
-                <input type="text" id="psicologoCita" required placeholder="Nombre del profesional">
-                <label>Fecha y Hora:</label>
-                <input type="datetime-local" id="fechaCita" required>
-                <button type="submit">Agendar Cita</button>
-            </form>
-            <h4>Mis Citas Programadas</h4>
-            <ul id="listaCitas">
-                <li>Cargando citas...</li>
-            </ul>
-        </div>
+    <main class="content-container">
+        <section class="hero">
+            <h1>Respira.<br><span>Estás en un lugar seguro.</span></h1>
+            <p>A veces la mente hace mucho ruido. Aquí encontrarás herramientas para calmarte.</p>
+            <div class="frase-dia" id="texto-frase">Cargando frase...</div>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <h3 style="margin-top: 3rem; color: var(--principal);">¿Cómo te sientes en este momento?</h3>
+                <div class="triage-container">
+                    <a href="lecturas.html" class="triage-btn triage-verde">🟢 Tranquilo / Quiero aprender</a>
+                    <a href="ejercicios.html" class="triage-btn triage-amarillo">🟡 Ansioso / Necesito distraerme</a>
+                    <a href="emergencia.html" class="triage-btn triage-rojo">🔴 Abrumado / Necesito ayuda</a>
+                </div>
 
-        <div style="padding: 15px; border: 1px solid #2E8B57;">
-            <h3>Comunicación Directa (Chats)</h3>
-            <button id="btnCrearChat">Iniciar Chat de Prueba</button>
-            <ul id="listaChats" style="margin-top: 15px;">
-                <li>Cargando chats...</li>
-            </ul>
-        </div>
-    </div>
+                <div class="herramienta-interactiva" style="margin-top: 3rem;">
+                    <h3 style="color: var(--secundario);">Mi Diario Privado</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;">Nadie más puede leer esto. Se guarda solo en tu
+                        dispositivo de forma segura.</p>
+                    <div class="diario-container">
+                        <textarea id="input-diario" class="input-diario"
+                            placeholder="¿Qué te hizo sentir mal hoy? o ¿Qué lograste hoy? Escríbelo para soltarlo..."></textarea>
+                        <button id="btn-guardar-diario" class="btn-primario">Guardar en mi diario</button>
+                        <div id="historial-diario" style="margin-top: 1.5rem;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <script type="module" src="app.js"></script>
+    <a href="https://wa.me/50583543372" target="_blank" class="whatsapp-flotante">💬</a>
+    <footer>
+        <p>© 2026 No te aisles.</p>
+    </footer>
+    <script src="script.js"></script>
 </body>
+
 </html>

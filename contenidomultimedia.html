@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos - No te aisles</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logo de No te aisles" class="logo-img">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lecturas.html">Lecturas</a></li>
+            <li><a href="ejercicios.html">Ejercicios</a></li>
+            <li><a href="videos.html" class="active">Contenido Multimedia</a></li>
+            <li><a href="emergencia.html" class="btn-borde-alerta">Emergencia</a></li>
+            <li><button id="btn-tema" class="btn-tema" title="Cambiar luz">🌗</button></li>
+            <li><button id="btn-salida-rapida" class="btn-salida" title="Tecla ESC">Salir</button></li>
+        </ul>
+    </nav>
+
+    <main class="content-container">
+        <h2 class="seccion-titulo">Videos de Apoyo y Relajación</h2>
+        <p style="text-align: center; margin-bottom: 2rem;">Tómate un momento para escuchar y observar. Pon el video en pantalla completa si lo necesitas.</p>
+        
+        <div class="video-grid">
+            
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/tEmt1Znux58?si=Z6Wd8h1k" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <h3 style="color: var(--principal);">Música para calmar la ansiedad</h3>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">Frecuencias suaves para relajar la mente sobrepensadora.</p>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/8wfwYq2XWCU?si=123" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <h3 style="color: var(--secundario);">Meditación Guiada Corta</h3>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">5 minutos para volver al centro y conectar con tu respiración.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <a href="https://wa.me/50583543372" target="_blank" class="whatsapp-flotante">💬</a>
+    <footer><p>© 2026 No te aisles.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

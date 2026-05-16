@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios - No te aisles</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logo de No te aisles" class="logo-img">
+        </div>
+       <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lecturas.html">Lecturas</a></li>
+            <li><a href="ejercicios.html">Ejercicios</a></li>
+            <li><a href="contenidomultimedia.html">Videos</a></li> <li><a href="emergencia.html" class="btn-borde-alerta">Emergencia</a></li>
+            <li><button id="btn-tema" class="btn-tema" title="Cambiar luz">🌗</button></li>
+            <li><button id="btn-salida-rapida" class="btn-salida" title="Tecla ESC">Salir</button></li>
+        </ul>
+    </nav>
+
+    <main class="content-container">
+        <h2 class="seccion-titulo">Ejercicios Interactivos</h2>
+
+        <div class="herramienta-interactiva">
+            <h3 style="color: var(--secundario);">El Globo de las Preocupaciones</h3>
+            <p>Escribe lo que te angustia y déjalo ir.</p>
+            <input type="text" id="input-preocupacion" class="input-preocupacion"
+                placeholder="Escribe tu angustia aquí...">
+            <br>
+            <button id="btn-soltar" class="btn-primario">Soltar y dejar ir 🎈</button>
+            <div id="zona-vuelo"></div>
+            <h2 class="seccion-titulo" style="margin-top: 3rem;">Sonidos de Calma (Anclaje)</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Usa audífonos si es posible. Elige el sonido que más te
+                relaje.</p>
+                
+        </div>
+
+            <div class="audio-card">
+                <h4>🌧️ Lluvia Suave</h4>
+                <audio controls
+                    src="https://cdn.pixabay.com/download/audio/2021/08/09/audio_893b82dfce.mp3?filename=heavy-rain-nature-sounds-8186.mp3"></audio>
+            </div>
+            <div class="audio-card">
+                <h4>🤎 Ruido Marrón (Enfoque)</h4>
+                <audio controls
+                    src="https://cdn.pixabay.com/download/audio/2023/02/28/audio_6590209f29.mp3?filename=brown-noise-140632.mp3"></audio>
+            </div>
+        </div>
+
+        <div class="herramienta-interactiva">
+            <h3 style="color: var(--principal);">Burbujas de la Calma</h3>
+            <p>Toca las burbujas para reventarlas suavemente.</p>
+            <button id="btn-juego" class="btn-verde">Iniciar Burbujas</button>
+            <div id="zona-burbujas" class="zona-burbujas"></div>
+        </div>
+
+        <div class="herramienta-interactiva">
+            <h3>Respiración 4-4-4-4</h3>
+            <p>Sigue el ritmo del círculo.</p>
+            <div id="circulo" class="circulo"><span id="texto-instruccion">Empezar</span></div>
+            <button id="btn-respiracion" class="btn-primario">Comenzar a respirar</button>
+        </div>
+    </main>
+
+    <a href="https://wa.me/50583543372" target="_blank" class="whatsapp-flotante">💬</a>
+    <footer>
+        <p>© 2026 No te aisles.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
